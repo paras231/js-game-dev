@@ -1,0 +1,28 @@
+.box {
+  border: 1px solid purple;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: center;
+  width: 140px;
+  height: 60px;
+  cursor: grabbing;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box_list {
+  display: grid;
+  place-items: center;
+  grid-template-columns: repeat(2, 1fr); /* This will create 2 equal columns */
+  column-gap: 10%; /* Adjusts space between columns */
+  row-gap: 10px; /* Space between rows */
+}
+
+@media (max-width: 768px) {
+  .box_list {
+    grid-template-columns: 1fr; /* Stacks the boxes in a single column on smaller screens */
+  }
+}
